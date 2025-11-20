@@ -1,0 +1,5 @@
+
+{
+  "name": "Next.js REST Client",
+  "description": "A powerful, lightweight REST client application built with Next.js and React, similar to Postman. It allows you to make HTTP requests (GET, POST, PUT, DELETE), view responses, and manage request history efficiently."
+}
